@@ -1,0 +1,4 @@
+kukatpally,101
+hydernagar,102
+ameerpet,103
+hitech city,104
